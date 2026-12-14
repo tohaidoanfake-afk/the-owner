@@ -1,0 +1,6 @@
+interface:
+  display_name: "Owner E5 Research"
+  short_description: "Nghiên cứu khách, đối thủ và cơ hội theo E5"
+  default_prompt: "Dùng $owner-e5-research để nghiên cứu khách hàng và đối thủ trước khi xây lời hứa marketing."
+policy:
+  allow_implicit_invocation: true
